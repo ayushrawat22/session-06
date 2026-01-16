@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Session 06 CSS Basics</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+
+   <header class="header">
+    <section class="header__logo">
+        <img src="./assets/logo_image.jpg" alt="my website logo" class="header__logo-image">
+        Ayush Rawat
+    </section>
+
+    <nav class="header__nav">
+        <ul class="nav__list">
+            <li class="nav__item">Home</li>
+            <li class="nav__item">About</li>
+            <li class="nav__item">Services</li>
+            <li class="nav__item">Contact</li>
+        </ul>
+    </nav>
+
+   </header>
+
+   <main>
+
+   <section class="hero">
+      <h1 id="hero-heading" class="hero__title">
+        Build Your CSS Skills
+      </h1>
+
+      <p class="hero__description">  Practice your CSS box model and layout skills by building this page. Adjust padding, margins, and more.</p>
+        
+        <button class="btn btn--main">Get Started</button>
+    </section>
+
+    <section class="features">
+
+      <div class="features__container">
+
+        <article class="feature-card">
+          <div class="feature-card__icon" id="feature-card-one"><img src="./assets/settings.gif" alt="Settings icon"></div>
+          <h3 class="feature-card__title">Customization</h3>
+          <p class="feature-card__text">
+            Customize your experience with our flexible options.
+          </p>
+          <button class="btn btn--blue">Learn More</button>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-card__icon" id="feature-card-two"><img src="./assets/rocket.gif" alt="Rocket icon"></div>
+          <h3 class="feature-card__title">Speed</h3>
+          <p class="feature-card__text">
+            Experience fast performance with our platform.
+          </p>
+          <button class="btn btn--green">Learn More</button>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-card__icon" id="feature-card-three"><img src="./assets/chat.gif" alt="Chat icon"></div>
+          <h3 class="feature-card__title">Support</h3>
+          <p class="feature-card__text">
+            Get help whenever you need 
+          </p>
+          <button class="btn btn--orange">Learn More</button>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="pricing">
+      <div class="pricing__container">
+
+        <article class="pricing-card">
+          <h3 class="pricing-card__title" id="pricing-basic">Basic Plan</h3>
+          <p class="pricing-card__price">
+            <span class="pricing-card__amount">$19</span> / month
+          </p>
+
+          <ul class="pricing-card__features">
+            <li><img src="./assets/tick.png" alt="tick"> 10 Projects</li>
+            <li><img src="./assets/tick.png" alt="tick">5GB Storage</li>
+            <li><img src="./assets/tick.png" alt="tick">Email Support</li>
+          </ul>
+
+          <button class="btn btn--blue">Select</button>
+        </article>
+
+        <article class="pricing-card">
+          <h3 class="pricing-card__title" id="pricing-standard">Standard Plan</h3>
+          <p class="pricing-card__price">
+            <span class="pricing-card__amount">$49</span> / month
+          </p>
+
+          <ul class="pricing-card__features">
+            <li><img src="./assets/tick.png" alt="tick">50 Projects</li>
+            <li><img src="./assets/tick.png" alt="tick">50GB Storage</li>
+            <li><img src="./assets/tick.png" alt="tick">Priority Support</li>
+          </ul>
+
+          <button class="btn btn--green">Select</button>
+        </article>
+
+        <article class="pricing-card">
+          <h3 class="pricing-card__title" id="pricing-premium">Premium Plan</h3>
+          <p class="pricing-card__price">
+            <span class="pricing-card__amount">$99</span> / month
+          </p>
+
+          <ul class="pricing-card__features">
+            <li><img src="./assets/tick.png" alt="tick">Unlimited Projects</li>
+            <li><img src="./assets/tick.png" alt="tick">200GB Storage</li>
+            <li><img src="./assets/tick.png" alt="tick">24/7 Support</li>
+          </ul>
+
+          <button class="btn btn--orange">Select</button>
+        </article>
+
+      </div>
+    </section>
+
+    
+   </main>
+
+    <footer class="footer">
+    <div class="footer__container">
+
+      <section class="footer__section">
+        <h4 class="footer__title">About</h4>
+        <ul class="footer__list">
+          <li><a href="#" id="footer-about-us">About Us</a></li>
+          <li><a href="#" id="footer-our-team">Our Team</a></li>
+        </ul>
+      </section>
+
+      <section class="footer__section">
+        <h4 class="footer__title">Links</h4>
+        <ul class="footer__list">
+          <li><a href="#"><img src="./assets/blue_tick.png" class="footer__tick" alt="blue tick"> FAQ</a></li>
+          <li><a href="#"><img src="./assets/blue_tick.png" class="footer__tick" alt="blue tick"> Blog</a></li>
+          <li><a href="#"><img src="./assets/blue_tick.png" class="footer__tick" alt="blue tick"> Support</a></li>
+        </ul>
+      </section>
+
+      <section class="footer__section">
+        <h4 class="footer__title">Contact</h4>
+        <address class="footer__contact">
+          <p><img src="./assets/mail.png" class="footer__contact-mail" alt="mail logo"> Email: <a href="mailto:ayush.rawat@axeno.co">ayush.rawat@axeno.co</a></p>
+          <p><img src="./assets/phone.png" class="footer__contact-phone" alt="phone logo"> Phone: +91 9045498835</p>
+        </address>
+      </section>
+
+    </div>
+  </footer>
+    
+</body>
+</html>
